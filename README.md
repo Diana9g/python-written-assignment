@@ -29,3 +29,14 @@ Install the required packages with:
 
 ```bash
 python -m pip install -r requirements.txt
+
+
+## Git Workflow
+
+Development changes are created in separate feature branches based on
+the `develop` branch.
+
+After a feature is completed and tested, the changes are committed and
+pushed to the remote repository. A Pull Request is then created against
+the `develop` branch so that the changes can be reviewed before they are
+merged.
